@@ -1,5 +1,5 @@
 {
-  "date_releve": "2026-12-06 20:15 CET",
+  "date_releve": "2026-12-06 11:51 CET",
   "asx_rgs": {
     "last_price": "$3.000",
     "todays_change": "-$0.109 (-3.536%)",
@@ -17,7 +17,7 @@
     "plus_bas": "3.77",
     "cloture_veille": "3.69",
     "volume": "154 628",
-    "statut_seance": null,
+    "statut_seance": "-",
     "heure_derniere_transaction": null
   },
   "erreur": null
