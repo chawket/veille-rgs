@@ -1,6 +1,6 @@
 {
-  "date_releve": "2026-12-07 06:30 CET",
-  "heure_sydney": "2026-12-07 16:30 AEDT",
+  "date_releve": "2026-12-07 17:11 CET",
+  "heure_sydney": "2026-12-08 03:11 AEDT",
   "source": "script sans IA (API asx.com.au)",
   "asx_rgs": {
     "last_price": 3.45,
@@ -8,7 +8,7 @@
     "todays_change_pct": 15.0,
     "volume": 1077709,
     "bid_offer_range": [
-      3.45,
+      3.4,
       3.5
     ],
     "day_range": [
