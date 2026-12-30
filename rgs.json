@@ -1,21 +1,21 @@
 {
-  "date_releve": "2026-12-29 06:30 CET",
-  "heure_sydney": "2026-12-29 16:30 AEDT",
+  "date_releve": "2026-12-30 06:30 CET",
+  "heure_sydney": "2026-12-30 16:30 AEDT",
   "source": "script sans IA (API asx.com.au)",
   "asx_rgs": {
-    "last_price": 4.45,
-    "todays_change": 0.45,
-    "todays_change_pct": 11.25,
-    "volume": 244073,
+    "last_price": 4.66,
+    "todays_change": 0.21,
+    "todays_change_pct": 4.719,
+    "volume": 496375,
     "bid_offer_range": [
-      4.45,
-      4.46
+      4.62,
+      4.66
     ],
     "day_range": [
-      4.03,
-      4.45
+      4.5200000000000005,
+      4.7
     ],
-    "previous_close": 4,
+    "previous_close": 4.45,
     "week52_range": [
       2.85,
       8.6
